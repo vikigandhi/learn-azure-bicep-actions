@@ -21,6 +21,7 @@ resource storage 'Microsoft.Storage/storageAccounts@2023-05-01' = {
   tags: {
     env: env
     series: 'learn-azure'
+    deployedBy: 'github-actions'
   }
 }
 
